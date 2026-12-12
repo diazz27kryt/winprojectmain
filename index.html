@@ -3,133 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08090b">
-  <meta name="description" content="WinProjects — независимые проекты для Minecraft. WinLaunch, WinVisuals и официальные обновления.">
-  <title>WinProjects — проекты нового уровня</title>
+  <meta name="theme-color" content="#050609">
+  <meta name="description" content="WinProjects — проекты для Minecraft на Android. WinLaunch и WinVisuals.">
+  <title>WinProjects — Создавай. Играй. Развивайся.</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/vertical.css">
 </head>
-<body>
+<body class="home-redesign">
   <div class="page-noise" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="./index.html" aria-label="WinProjects — главная">
-      <span class="brand-mark"><span>W</span></span>
-      <span class="brand-name">WIN<span>PROJECTS</span></span>
+      <span class="brand-mark"><span>W</span></span><span class="brand-name">WinProjects</span>
     </a>
-    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
-      <span></span><span></span>
-    </button>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
     <nav class="nav" id="primary-nav">
       <a class="nav-link active" href="./index.html">Главная</a>
-      <a class="nav-link" href="./index.html#projects">Проекты</a>
+      <a class="nav-link" href="#projects">Проекты</a>
       <a class="nav-link" href="./downloads.html">Загрузки</a>
       <a class="nav-link" href="./news.html">Новости</a>
-      <a class="nav-link" href="./about.html">О проекте</a>
-      <a class="nav-cta" href="./downloads.html">Скачать <span aria-hidden="true">↗</span></a>
+      <a class="nav-link" href="./about.html">О нас</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero container">
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> INDEPENDENT PROJECT HUB</div>
-        <h1>Технологии,<br><span class="gradient-text">которые играют</span><br>по твоим правилам.</h1>
-        <p class="hero-lead">WinProjects объединяет инструменты для Minecraft: собственный Android-лаунчер, визуальные настройки и новые идеи.</p>
+    <section class="reference-hero">
+      <div class="hero-scene" aria-hidden="true">
+        <div class="scene-moon"></div><div class="scene-stars"></div>
+        <div class="scene-dragon">◆</div>
+        <div class="scene-castle"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+        <div class="scene-cat"><span class="cat-ears">◆ ◆</span><span class="cat-face">●ᴥ●</span></div>
+        <div class="scene-water"></div>
+      </div>
+      <div class="reference-hero-copy">
+        <div class="official-pill"><span>✧</span> Официальный сайт</div>
+        <h1>WinProjects</h1>
+        <h2>Создавай. Играй. Развивайся.</h2>
+        <p>Лучшие проекты для Minecraft<br>на Android в одном месте.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Исследовать проекты <span aria-hidden="true">↘</span></a>
-          <a class="button button-quiet" href="./about.html">О WinProjects <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="hero-meta">
-          <span><i class="meta-icon">01</i> ANDROID</span>
-          <span><i class="meta-icon">02</i> MINECRAFT</span>
-          <span><i class="meta-icon">03</i> CUSTOMIZATION</span>
+          <a class="button button-primary" href="#projects"><span>▶</span> Перейти к проектам <b>→</b></a>
+          <a class="button button-quiet" href="#advantages"><span>↓</span> Узнать больше <b>↓</b></a>
         </div>
       </div>
-      <div class="hero-art reveal" aria-label="Абстрактная стеклянная композиция WinProjects">
-        <div class="orb orb-one"></div><div class="orb orb-two"></div>
-        <div class="glass-panel panel-back"></div>
-        <div class="glass-panel panel-front">
-          <div class="panel-top"><span class="tiny-mark">W.</span><span class="panel-live"><i></i> WINPROJECTS</span></div>
-          <div class="panel-center">
-            <div class="wp-symbol">W</div>
-            <div class="panel-title">MAKE IT<br><strong>YOUR WORLD.</strong></div>
-          </div>
-          <div class="panel-bottom"><span>DESIGNED TO PLAY</span><span>2026 / WP</span></div>
-        </div>
-        <div class="floating-chip chip-one"><span class="chip-dot"></span> WINLAUNCH</div>
-        <div class="floating-chip chip-two">VISUALS <span>✳</span></div>
-      </div>
-      <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
     </section>
 
-    <section class="ticker" aria-label="Направления проектов">
-      <div class="ticker-track"><span>WINLAUNCH</span><b>✳</b><span>WINVISUALS</span><b>✳</b><span>MINECRAFT</span><b>✳</b><span>WINPROJECTS</span><b>✳</b><span>WINLAUNCH</span><b>✳</b><span>WINVISUALS</span><b>✳</b><span>MINECRAFT</span><b>✳</b></div>
-    </section>
-
-    <section class="section container" id="projects">
-      <div class="section-heading reveal">
-        <div><div class="eyebrow">01 / OUR PROJECTS</div><h2>Создано для <span class="muted-text">твоего мира.</span></h2></div>
-        <p>Два проекта. Одна идея — дать больше свободы и контроля над игровым опытом.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-launch reveal">
-          <div class="project-card-top"><span class="project-index">PROJECT / 001</span><span class="project-badge">ANDROID</span></div>
-          <div class="project-visual launch-visual"><div class="launch-ring ring-a"></div><div class="launch-ring ring-b"></div><div class="launch-core"><span>W</span></div><div class="visual-caption">YOUR GAME<br>STARTS HERE</div></div>
-          <div class="project-card-content">
-            <div><div class="eyebrow">MINECRAFT LAUNCHER</div><h3>WinLaunch<span class="title-period">.</span></h3></div>
-            <p>Лаунчер Minecraft для Android. Сборки, настройки и удобный запуск игры в одном месте.</p>
-            <a class="text-link" href="./projects/winlaunch.html">О проекте <span>↗</span></a>
-          </div>
-        </article>
-        <article class="project-card project-visuals reveal">
-          <div class="project-card-top"><span class="project-index">PROJECT / 002</span><span class="project-badge">CLIENT MOD</span></div>
-          <div class="project-visual visuals-visual"><div class="visual-grid"></div><div class="visual-crosshair"></div><div class="visual-window"><div class="window-head"><i></i><i></i><i></i><span>WINVISUALS</span></div><div class="window-line wide"></div><div class="window-line"></div><div class="window-slider"><i></i></div><div class="window-line short"></div></div><div class="visual-tag">CUSTOM<br>YOUR VIEW</div></div>
-          <div class="project-card-content">
-            <div><div class="eyebrow">VISUAL CUSTOMIZATION</div><h3>WinVisuals<span class="title-period">.</span></h3></div>
-            <p>Настройка визуального опыта Minecraft: интерфейс, эффекты, прицел и конфигурации.</p>
-            <a class="text-link" href="./projects/winvisuals.html">О проекте <span>↗</span></a>
-          </div>
-        </article>
+    <section class="reference-projects container" id="projects">
+      <div class="reference-section-title"><span class="title-star">★</span><div><h2>Наши проекты</h2><p>Два мощных проекта для твоего Minecraft-путешествия.</p></div></div>
+      <div class="reference-project-grid">
+        <a class="reference-project-card" href="./projects/winlaunch.html">
+          <div class="reference-app-icon winlaunch-icon"><span>W</span></div>
+          <div class="reference-project-copy"><h3>WinLaunch</h3><p>Современный лаунчер для Minecraft на Android.</p></div>
+          <span class="round-arrow">→</span>
+        </a>
+        <a class="reference-project-card" href="./projects/winvisuals.html">
+          <div class="reference-app-icon visuals-icon"><span class="eye-shape">◉</span></div>
+          <div class="reference-project-copy"><h3>WinVisuals</h3><p>Уникальные визуалы и эффекты в игре.</p></div>
+          <span class="round-arrow">→</span>
+        </a>
       </div>
     </section>
 
-    <section class="manifesto">
-      <div class="container manifesto-inner reveal">
-        <div class="eyebrow">02 / OUR APPROACH</div>
-        <h2>Не просто функции.<br><span class="gradient-text">Свобода настроить под себя.</span></h2>
-        <p>Мы создаём инструменты, которые должны быть понятными, удобными и выглядеть так же хорошо, как работают.</p>
-        <a class="button button-outline" href="./about.html">Узнать о WinProjects <span>→</span></a>
-      </div>
-      <div class="manifesto-shape" aria-hidden="true">W</div>
-    </section>
-
-    <section class="section container feature-section">
-      <div class="section-heading reveal">
-        <div><div class="eyebrow">03 / THE DETAILS</div><h2>Всё важное <span class="muted-text">на виду.</span></h2></div>
-        <p>Официальная точка входа для обновлений, описаний и материалов проектов.</p>
-      </div>
-      <div class="feature-grid">
-        <a class="feature-card reveal" href="./downloads.html"><span class="feature-number">01</span><span class="feature-icon">↓</span><h3>Загрузки</h3><p>Переход к официальным страницам релизов и сборок.</p><span class="feature-arrow">↗</span></a>
-        <a class="feature-card reveal" href="./news.html"><span class="feature-number">02</span><span class="feature-icon">◷</span><h3>Новости</h3><p>Обновления, заметки о разработке и планы проектов.</p><span class="feature-arrow">↗</span></a>
-        <a class="feature-card reveal" href="./about.html"><span class="feature-number">03</span><span class="feature-icon">✳</span><h3>О проекте</h3><p>Идея WinProjects, направления и способы связи.</p><span class="feature-arrow">↗</span></a>
+    <section class="reference-advantages container" id="advantages">
+      <div class="reference-section-title"><span class="title-star bolt">ϟ</span><div><h2>Преимущества</h2><p>Почему выбирают WinProjects?</p></div></div>
+      <div class="reference-benefits">
+        <div class="benefit-card"><span class="benefit-icon">◴</span><span>Высокая<br>производительность</span></div>
+        <div class="benefit-card"><span class="benefit-icon">◇</span><span>Стильный<br>дизайн</span></div>
+        <div class="benefit-card"><span class="benefit-icon">♧</span><span>Регулярные<br>обновления</span></div>
+        <div class="benefit-card"><span class="benefit-icon">▯</span><span>Поддержка<br>Android</span></div>
       </div>
     </section>
 
-    <section class="closing container reveal">
-      <div class="closing-card">
-        <div class="eyebrow">THE NEXT UPDATE STARTS HERE</div>
-        <h2>Готов посмотреть,<br><span class="gradient-text">что мы создаём?</span></h2>
-        <a class="button button-primary" href="./downloads.html">Перейти к загрузкам <span>↗</span></a>
-        <div class="closing-watermark">WP</div>
-      </div>
+    <section class="reference-join container">
+      <div><h2>Присоединяйся к WinProjects!</h2><p>Будь в курсе новостей, скачивай обновления<br class="desktop-break"> и открывай новые возможности.</p></div>
+      <a class="button button-primary telegram-button" href="https://t.me/perehodtowinner" target="_blank" rel="noopener noreferrer"><span>➤</span> Подписаться на ТГ</a>
+      <div class="join-crown" aria-hidden="true">♛</div>
     </section>
   </main>
 
-  <footer class="site-footer container">
-    <a class="brand footer-brand" href="./index.html"><span class="brand-mark"><span>W</span></span><span class="brand-name">WIN<span>PROJECTS</span></span></a>
-    <span class="footer-copy">© <span data-year>2026</span> WINPROJECTS. ALL RIGHTS RESERVED.</span>
-    <div class="footer-links"><a href="./about.html">О проекте</a><a href="https://github.com/diazz27kryt" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+  <footer class="reference-footer container">
+    <a class="brand footer-brand" href="./index.html"><span class="brand-mark"><span>W</span></span><span class="brand-name">WinProjects</span></a>
+    <nav class="footer-nav"><a href="./index.html">Главная</a><a href="#projects">Проекты</a><a href="./news.html">Новости</a><a href="./about.html">О нас</a></nav>
+    <div class="footer-social">
+      <a href="https://t.me/perehodtowinner" aria-label="Telegram" target="_blank" rel="noopener noreferrer">➤</a>
+      <a href="https://github.com/diazz27kryt" aria-label="GitHub" target="_blank" rel="noopener noreferrer">⌘</a>
+      <a href="./about.html" aria-label="Контакты">◎</a>
+    </div>
+    <p class="footer-copy">© 2026 WinProjects. Все права защищены.</p>
   </footer>
   <script src="./assets/js/main.js" defer></script>
 </body>
