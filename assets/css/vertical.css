@@ -1,0 +1,72 @@
+/* WinProjects — vertical Black Liquid Glass redesign */
+:root{--max:980px}
+body{background:#050608}
+body:before{background:radial-gradient(ellipse at 50% 12%,rgba(150,160,180,.16),transparent 42%),radial-gradient(ellipse at 5% 70%,rgba(110,120,145,.08),transparent 38%)}
+.site-header{width:min(980px,calc(100% - 36px));margin:14px auto 0;padding:12px 18px;border:1px solid rgba(255,255,255,.18);border-radius:22px;background:rgba(12,13,17,.72);box-shadow:0 12px 45px #0008,inset 0 1px 0 #ffffff25}
+.brand-mark{border-radius:12px;box-shadow:0 0 25px #fff2,inset 0 1px 0 #fff6}
+.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-top:74px;padding-bottom:72px}
+.hero-copy{max-width:760px}
+.hero h1{max-width:760px;margin:18px 0;font-size:clamp(54px,9vw,92px);line-height:.98;letter-spacing:-.085em}
+.hero-lead{max-width:620px;font-size:16px}
+.eyebrow{letter-spacing:.17em}
+.button{min-height:49px;padding-inline:21px;border-radius:999px}
+.button-primary{box-shadow:0 0 26px #ffffff25,inset 0 1px 0 #fff}
+.button-quiet,.button-outline{border-radius:999px;background:rgba(255,255,255,.045);backdrop-filter:blur(16px)}
+.hero-art{width:100%;min-height:440px;margin:28px 0 0;border:1px solid #ffffff20;border-radius:30px;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#555d6c 0,#202630 36%,#090b10 78%);box-shadow:inset 0 1px 0 #ffffff30,0 30px 90px #000b}
+.hero-art:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#050608 100%),radial-gradient(circle at 50% 35%,#dce4f522,transparent 32%);z-index:0}
+.hero-art:after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:43%;background:linear-gradient(135deg,#171c24,#080a0d 55%,#242a34);clip-path:polygon(0 100%,0 58%,12% 58%,18% 34%,27% 34%,32% 51%,40% 51%,46% 12%,52% 12%,59% 50%,68% 50%,74% 27%,83% 27%,89% 55%,100% 55%,100% 100%);filter:drop-shadow(0 -8px 20px #fff2);z-index:0}
+.orb-one{width:390px;height:390px;background:radial-gradient(circle at 35% 25%,#687181 0,#252d39 34%,#080a0d 72%);opacity:.9}
+.orb-two{width:310px;height:310px;border-color:#ffffff32;box-shadow:0 0 90px #dce5ff25,inset 0 0 60px #fff2}
+.panel-front{z-index:1;width:270px;height:340px;border-radius:28px;transform:rotate(-7deg) translateY(4px);background:linear-gradient(145deg,#ffffff30,#ffffff08 48%,#ffffff18)}
+.panel-back{z-index:0;width:290px;height:360px;transform:rotate(9deg) translate(35px,8px)}
+.floating-chip{z-index:2;border-radius:999px;background:rgba(20,23,30,.78);border-color:#ffffff38}
+.hero-scroll{display:none}
+.ticker{border-color:#ffffff1a;background:#ffffff04}
+.ticker-track{padding-block:19px}
+.section{padding-top:82px;padding-bottom:82px}
+.section-heading{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:27px}
+.section-heading h2,.manifesto h2,.closing h2{font-size:clamp(34px,6vw,54px)}
+.section-heading>p{max-width:620px}
+.project-grid{grid-template-columns:1fr;gap:20px}
+.project-card{border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.025) 55%,rgba(255,255,255,.07));backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 #ffffff22,0 24px 70px #0008}
+.project-card:hover{transform:translateY(-3px);border-color:#ffffff55}
+.project-visual{height:300px;border-radius:18px;background:radial-gradient(ellipse at 50% 45%,#48515f 0,#1b2029 48%,#090b0f 90%)}
+.project-card-content{padding:25px 26px 27px}
+.project-card-content h3{font-size:36px}
+.project-card-content>p{font-size:13px}
+.manifesto{position:relative;overflow:hidden;border-block:1px solid #ffffff18;background:linear-gradient(110deg,#141820,#090b0f 65%,#171c25)}
+.manifesto-inner{position:relative;z-index:1;padding-top:85px;padding-bottom:85px}
+.manifesto p{max-width:570px;color:#a6acb6}
+.manifesto-shape{color:#ffffff08}
+.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.feature-card{min-height:190px;padding:24px;border:1px solid #ffffff25;border-radius:22px;background:linear-gradient(145deg,#ffffff18,#ffffff04 65%,#ffffff0d);box-shadow:inset 0 1px 0 #ffffff20;backdrop-filter:blur(16px)}
+.feature-card h3{font-size:20px}
+.feature-card p{max-width:260px}
+.closing{padding-top:25px;padding-bottom:82px}
+.closing-card{position:relative;overflow:hidden;padding:42px;border:1px solid #ffffff35;border-radius:28px;background:linear-gradient(125deg,#252b36a8,#0b0d12e8 70%);box-shadow:inset 0 1px 0 #ffffff30,0 25px 70px #0008}
+.closing-card:after{content:"";position:absolute;right:-5%;top:-90%;width:360px;height:360px;border:1px solid #ffffff25;border-radius:50%;box-shadow:0 0 0 30px #ffffff05,0 0 0 60px #ffffff04}
+.closing-card .button{position:relative;z-index:1}
+.site-footer{padding-top:24px;padding-bottom:32px}
+@media(max-width:700px){
+ .site-header{width:calc(100% - 24px);margin-top:10px;padding:10px 13px;border-radius:18px}
+ .hero{padding-top:55px;padding-bottom:55px}
+ .hero h1{font-size:clamp(46px,12vw,66px)}
+ .hero-lead{font-size:14px}
+ .hero-art{min-height:330px;margin-top:24px;border-radius:23px;transform:none}
+ .orb-one{width:275px;height:275px}
+ .orb-two{width:225px;height:225px}
+ .panel-front{width:220px;height:280px;padding:18px}
+ .panel-back{width:240px;height:300px}
+ .wp-symbol{font-size:76px}
+ .floating-chip{font-size:8px;padding:8px 10px}
+ .section{padding-top:64px;padding-bottom:64px}
+ .project-visual{height:235px;margin-inline:11px}
+ .project-card-content{grid-template-columns:1fr;padding:21px}
+ .project-card-content>p{font-size:12px}
+ .feature-grid{grid-template-columns:1fr}
+ .feature-card{min-height:155px}
+ .manifesto-inner{padding-top:65px;padding-bottom:65px}
+ .closing-card{padding:30px 22px;border-radius:22px}
+ .site-footer{gap:16px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
